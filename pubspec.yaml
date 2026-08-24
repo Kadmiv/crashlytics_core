@@ -1,0 +1,21 @@
+name: crashlytics_core
+description: "Core interfaces and utilities for Crashlytics and Error Reporting modules"
+version: 1.0.0
+
+environment:
+  sdk: ">=3.8.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core:
+  dio: ">=5.4.0 <6.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
